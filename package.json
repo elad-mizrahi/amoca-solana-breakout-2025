@@ -38,6 +38,9 @@
     "@wormhole-foundation/sdk-evm": "1.16.1",
     "@wormhole-foundation/sdk-solana": "1.16.1",
     "@wormhole-foundation/sdk": "1.16.1",
+    "@wormhole-foundation/sdk-definitions": "1.16.1",
+    "@wormhole-foundation/sdk-base": "1.16.1",
+    "@wormhole-foundation/wormhole-connect": "2.4.0",
     "dotenv": "16.5.0"
   },
   "devDependencies": {
