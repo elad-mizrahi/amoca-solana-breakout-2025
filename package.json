@@ -18,8 +18,8 @@
     "@radix-ui/react-label": "^2.1.4",
     "@radix-ui/react-slot": "^1.2.0",
     "@tanstack/react-query": "^5.74.7",
-    "@wallet-ui/react": "1.1.0-canary-20250415034938",
-    "@wallet-ui/tailwind": "1.1.0-canary-20250415034938",
+    "@wallet-ui/react": "1.1.0-canary-20250323230043",
+    "@wallet-ui/tailwind": "1.1.0-canary-20250323230043",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "gill": "^0.8.3",
@@ -41,6 +41,11 @@
     "@wormhole-foundation/sdk-definitions": "1.16.1",
     "@wormhole-foundation/sdk-base": "1.16.1",
     "@wormhole-foundation/wormhole-connect": "2.4.0",
+    "@wormhole-foundation/sdk-definitions-ntt": "0.7.1",
+    "@wormhole-foundation/sdk-evm-ntt": "0.7.1",
+    "@wormhole-foundation/sdk-route-ntt": "0.7.1",
+    "@wormhole-foundation/sdk-solana-ntt": "0.7.1",
+    "rpc-websockets": "10.0.0",
     "dotenv": "16.5.0"
   },
   "devDependencies": {
