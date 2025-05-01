@@ -1,9 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [
-`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AMOCA Protocol: Green Finance on Sui & Solana
+
+**AMOCA** (AI Modeling Optimization for Climate Actions) is a protocol for green finance, leveraging the Sui and Solana blockchains to tokenize and trade environmental impact credits.
+
+## Overview
+
+AMOCA enables the creation, verification, and trading of NFT-based credits for water conservation and renewable energy activities. The protocol uses AI and DePIN hardware to ensure data integrity and optimize climate-positive actions.
+
+---
+
+## Water Credits 💧
+
+Convert verified water conservation, efficient irrigation, rainwater harvesting, watershed protection, or advanced wastewater treatment into tradable NFT credits. Surplus credits can be sold on the AMOCA marketplace.
+
+**Eligible Activities:**
+
+- 🚿 Water Conservation
+- 🌱 Efficient Irrigation
+- 🌧️ Rainwater Harvesting
+- 🏞️ Watershed Protection
+- ♻️ Wastewater Treatment
+- 🌊 Water Recycling
+
+---
+
+## Energy Credits ⚡
+
+Track renewable energy generation (solar, wind) via DePIN hardware. Verified clean energy data earns rewards and can be tokenized for trading or offsetting.
+
+**Eligible Activities:**
+
+- ☀️ Solar Energy Generation
+- 🌬️ Wind Energy Production
+- 🔋 Energy Storage
+- 🏭 Industrial Efficiency
+- 🏢 Building Optimization
+- 🔄 Microgrids
+
+---
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/manolaz/amoca-solana-breakout-2025.git
+cd amoca-solana-breakout-2025
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
@@ -15,25 +60,18 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+- [Sui Documentation](https://docs.sui.io/)
+- [Solana Documentation](https://docs.solana.com/)
+- [Next.js Documentation](https://nextjs.org/docs/)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions
-are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use
-the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme)
-from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for
-more details.
+MIT
